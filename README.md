@@ -56,6 +56,6 @@ what it does:
 • Implement real-time object tracking for moving objects.
 • Deploy as a full-stack application with Flask or FastAPI.
 
-**Screenshot**: link:
+**Screenshot**: link: https://github.com/ArchiSaini18/Object-Detection-Gender-Prediction-System/blob/main/Screenshot%202025-11-18%20133758.png
 
 
